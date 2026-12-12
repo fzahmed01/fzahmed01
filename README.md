@@ -6,6 +6,18 @@
 
 📍 Cologne, Germany · EIT InnoEnergy MSc · PRINCE2
 
+#### ⚡ Energy flexibility in Germany: open-data projects
+
+Five small projects, each answering one question with open German data. Code, charts and results in **[energy-ai-showcase](https://github.com/fzahmed01/energy-ai-showcase)**.
+
+| Project | Headline |
+|:--|:--|
+| [Community batteries](https://github.com/fzahmed01/energy-ai-showcase/tree/main/01-community-battery-flexibility) | Shared operation cuts a suburb's grid peak by 54% |
+| [Day-ahead price forecast](https://github.com/fzahmed01/energy-ai-showcase/tree/main/02-german-price-forecast) | 16% lower error than "same hour yesterday" |
+| [Electricity market map](https://github.com/fzahmed01/energy-ai-showcase/tree/main/03-german-market-map) | Only 3 of 19 markets are open to a community battery directly |
+| [Grid flexibility](https://github.com/fzahmed01/energy-ai-showcase/tree/main/04-grid-flexibility) | Smart EV charging removes all overloads in a 2040 suburb |
+| [Data centre flexibility](https://github.com/fzahmed01/energy-ai-showcase/tree/main/05-data-centre-flexibility) | Shifting 20% of computing saves a 10 MW site about 670k € a year |
+
 <!---
 fzahmed01/fzahmed01 is a special repository: its README.md appears on your GitHub profile.
 --->
