@@ -12,7 +12,7 @@ Six small projects, each answering one question with open German data. Code, cha
 
 | Project | Headline |
 |:--|:--|
-| [Community batteries](https://github.com/fzahmed01/energy-ai-showcase/tree/main/01-community-battery-flexibility) | Shared operation cuts a suburb's grid peak by 54% |
+| [Energy sharing](https://github.com/fzahmed01/energy-ai-showcase/tree/main/01-energy-sharing) | Sharing solar between buildings adds only about 62 € per neighbouring flat a year, before running costs |
 | [Day-ahead price forecast](https://github.com/fzahmed01/energy-ai-showcase/tree/main/02-german-price-forecast) | 16% lower error than "same hour yesterday" |
 | [Electricity market map](https://github.com/fzahmed01/energy-ai-showcase/tree/main/03-german-market-map) | Only 3 of 19 markets are open to a community battery directly |
 | [Grid flexibility](https://github.com/fzahmed01/energy-ai-showcase/tree/main/04-grid-flexibility) | Smart EV charging removes all overloads in a 2040 suburb |
