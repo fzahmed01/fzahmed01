@@ -8,7 +8,7 @@
 
 #### ⚡ Energy flexibility in Germany: open-data projects
 
-Five small projects, each answering one question with open German data. Code, charts and results in **[energy-ai-showcase](https://github.com/fzahmed01/energy-ai-showcase)**.
+Six small projects, each answering one question with open German data. Code, charts and results in **[energy-ai-showcase](https://github.com/fzahmed01/energy-ai-showcase)**.
 
 | Project | Headline |
 |:--|:--|
@@ -17,6 +17,7 @@ Five small projects, each answering one question with open German data. Code, ch
 | [Electricity market map](https://github.com/fzahmed01/energy-ai-showcase/tree/main/03-german-market-map) | Only 3 of 19 markets are open to a community battery directly |
 | [Grid flexibility](https://github.com/fzahmed01/energy-ai-showcase/tree/main/04-grid-flexibility) | Smart EV charging removes all overloads in a 2040 suburb |
 | [Data centre flexibility](https://github.com/fzahmed01/energy-ai-showcase/tree/main/05-data-centre-flexibility) | Shifting 20% of computing saves a 10 MW site about 670k € a year |
+| [Value to the power system](https://github.com/fzahmed01/energy-ai-showcase/tree/main/06-system-flexibility) | With 20% of demand flexible, an 80% renewable Germany needs 38% fewer batteries |
 
 <!---
 fzahmed01/fzahmed01 is a special repository: its README.md appears on your GitHub profile.
